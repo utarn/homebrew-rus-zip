@@ -1,9 +1,9 @@
 cask "rus-zip" do
-  version "1.0.23"
+  version "1.0.24"
 
   # Apple Silicon only — Intel (osx-x64) builds are discontinued.
-  url "https://github.com/utarn/rus-zip/releases/download/v1.0.23/RusZip-mac-arm64.zip"
-  sha256 "9b7ef5a7971957ceaaad59f2b32f965a2a2fa5cb90ad03f33500c7a8de196f38"
+  url "https://github.com/utarn/rus-zip/releases/download/v1.0.24/RusZip-mac-arm64.zip"
+  sha256 "0af7f21147067cb5584d94531a3e3886a48d48d45b1e46732a0b3a174992249a"
 
   name "RUS ZIP"
   desc "Modern cross-platform archive utility powered by Tar+Zstandard (.zrus) and Avalonia"

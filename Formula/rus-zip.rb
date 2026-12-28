@@ -1,18 +1,18 @@
 class RusZip < Formula
   desc "Cross-platform compression suite powered by Tar+Zstandard (.zrus)"
   homepage "https://github.com/utarn/rus-zip"
-  version "1.0.23"
+  version "1.0.24"
   license "Proprietary"
 
   on_macos do
     # Apple Silicon only — Intel (osx-x64) builds are discontinued.
-    url "https://github.com/utarn/rus-zip/releases/download/v1.0.23/rus-zip-cli-osx-arm64.zip"
-    sha256 "09a88b80be5418bfd8a6a6d92c4f9da87b70d5160a0851e49edd66b9b8fc0ab1"
+    url "https://github.com/utarn/rus-zip/releases/download/v1.0.24/rus-zip-cli-osx-arm64.zip"
+    sha256 "cd95b7a57834d47bb619839fd6c9ed5393a47f74914ed9eeeaed8afc1d4a8321"
   end
 
   on_linux do
-    url "https://github.com/utarn/rus-zip/releases/download/v1.0.23/rus-zip-cli-linux-x64"
-    sha256 "1cc9dee1f94cd9de773884f9e2645f7688428b39eb996468d4714767fc8f27d2"
+    url "https://github.com/utarn/rus-zip/releases/download/v1.0.24/rus-zip-cli-linux-x64"
+    sha256 "4cc3f390245644bf502af1799e47bfd2309424dbe0d65b60a4472809b9acabc7"
   end
 
   def install
